@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://qauqeaaxqqo.praldexon.top/)** |
+| **Direct link** | **[Install](https://jwwjkboyprp.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://qauqeaaxqqo.praldexon.top/)** in your browser
+1. Open **[Link](https://jwwjkboyprp.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# AIDA64 Extreme on Windows — setup & troubleshooting
-
-**AIDA64-Extreme-Install-Walkthrough**
-
-Notes for users who need AIDA64 Extreme running on Windows — especially when aida64 setup fails, updates break, or the app won't start.
-
----
 
 ## Get AIDA64 Extreme on Windows
 
